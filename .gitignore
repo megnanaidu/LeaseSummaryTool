@@ -1,0 +1,7 @@
+.venv/
+venv/
+__pycache__/
+.DS_Store
+# Rebuilt every time a lease is loaded
+data/corpus/
+data/index/
