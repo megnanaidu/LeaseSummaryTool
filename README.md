@@ -10,6 +10,7 @@ This tool lets a student upload a lease PDF and either **pick a topic** (for exa
 
 There is a web app (Streamlit) and a command-line version. Both use the same backend.
 
+video walkthrough: https://mediaspace.illinois.edu/media/t/1_ol5yskem
 ---
 
 ## 1. Setup
